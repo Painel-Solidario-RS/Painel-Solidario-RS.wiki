@@ -4,7 +4,7 @@ Este repositório de wiki é um espaço dedicado à documentação, colaboraçã
 
 ## Fluxograma do processo de publicação
 
-![Fluxograma do processo de publicação](https://github.com/Painel-Solidario-RS/wiki/blob/main/imgs/flowchart.png?raw=true)
+![Fluxograma do processo de publicação](https://github.com/Painel-Solidario-RS/Painel-Solidario-RS/blob/main/.github/wiki/flowchart.png?raw=true)
 
 
 ## Padrão e boas práticas de desenvolvimento
