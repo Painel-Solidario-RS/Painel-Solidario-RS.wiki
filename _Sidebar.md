@@ -7,7 +7,7 @@ Bem-vindo ao projeto! Aqui você encontra a documentação e as instruções par
 - [Instalação](Instalação)
 - [Guia de Uso](Guia-de-Uso)
 - [Contribuição](Contribuição)
-   -- [Boas praticas](Contribuição)
+   -[Boas praticas](Contribuição)
 - [Código de Conduta](Código-de-Conduta)
 - [FAQ](FAQ)
 - [Roadmap](Roadmap)
