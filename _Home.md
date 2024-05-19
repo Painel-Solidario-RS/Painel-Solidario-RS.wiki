@@ -5,7 +5,8 @@
 Aqui você encontra a documentação necessária para colaborar e utilizar nosso projeto.
 
 ## Índice
-- [Visão Geral](Visão-Geral)
+- [Conheça a iniciativa](Conheça-a-iniciativa)
+- [Arquitetura do Projeto](Arquitetura-do-projeto)
 - [Instalação](Instalação)
 - [Guia de Uso](Guia-de-Uso)
 - [Contribuição](Contribuição)
