@@ -1,5 +1,3 @@
-# Visão Geral
-
 Este projeto voluntário e open source tem como objetivo...
 
 ## Objetivos
