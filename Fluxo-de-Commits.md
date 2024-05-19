@@ -6,11 +6,6 @@ Este repositório de wiki é um espaço dedicado à documentação, colaboraçã
 
 ![Fluxograma do processo de publicação](https://github.com/Painel-Solidario-RS/Painel-Solidario-RS/blob/main/.github/wiki/flowchart.png?raw=true)
 
-
-## Padrão e boas práticas de desenvolvimento
-
-Utilizaremos por padrão inglês para nomenclaturizar as variáveis, objetos e funções do código do projeto.
-
 ## Commits
 
 Utilizaremos commits com o tipo, o número do ticket seguido por sua descrição em inglês, segue exemplo abaixo:
