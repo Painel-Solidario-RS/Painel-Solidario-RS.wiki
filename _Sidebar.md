@@ -1,8 +1,5 @@
-# Bem-vindo ao Painel Solidário!
-
-**Estamos muito felizes com sua chegada.** Por aqui estamos construindo um legado genuinamente solidário para o mundo e provavelmente você escutará isso algumas vezes, afinal, esse é nosso propósito e sempre é bom relembrar. 
-
-Aqui você encontra a documentação necessária para colaborar e utilizar nosso projeto.
+# Painel Solidário
+Bem-vindo ao projeto! Aqui você encontra a documentação e as instruções para contribuir.
 
 ## Índice
 - [Visão Geral](Visão-Geral)
