@@ -2,7 +2,8 @@
 Bem-vindo ao projeto! Aqui você encontra a documentação e as instruções para contribuir.
 
 ## Índice
-- [Visão Geral](Visão-Geral)
+- [Conheça a iniciativa](Conheça-iniciativa)
+- [Arquitetura do Projeto](Arquitetura-projeto)
 - [Instalação](Instalação)
 - [Guia de Uso](Guia-de-Uso)
 - [Contribuição](Contribuição)
