@@ -17,7 +17,6 @@ Utilizamos o Power BI para criar um dashboard interativo que reflete as principa
 O frontend foi construído com ReactJS e TypeScript, uma poderosa combinação que oferece tipagem estática e outros recursos avançados de programação para garantir um código mais robusto e menos propenso a erros. Para garantir uma UI consistente e estilizada, utilizamos a biblioteca de componentes MUI. Além disso, o bundler Vite foi escolhido para uma experiência de desenvolvimento rápida e eficiente.
 
 ### 🔙 Backend
-
 - **Framework**: NestJS
 - **ORM**: TypeORM
 - **Banco de Dados**: PostgreSQL
