@@ -2,7 +2,8 @@
 
 **Estamos muito felizes com sua chegada.** Por aqui, estamos construindo um legado genuinamente solidário para o mundo. Você provavelmente escutará isso algumas vezes, afinal, esse é nosso propósito e sempre é bom relembrar.
 
-Aqui encontrará toda a documentação necessária para conhecer, colaborar, contribuir e utilizar nosso projeto. Fique à vontade! 😊
+Aqui encontrará toda a documentação necessária para conhecer, colaborar, contribuir e utilizar nosso projeto. 
+Fique à vontade! 😊
 
 ## Índice
 - [Conheça a iniciativa](Conheça-a-iniciativa)
