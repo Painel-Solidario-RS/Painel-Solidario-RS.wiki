@@ -8,25 +8,25 @@ Somos o Painel Solidário, um projeto apoiado pela Universidade Feevale de Novo 
 - Está tudo bem se precisar dizer “não”. Todos temos vida pessoal e profissional.
 
 ## 📜 História do Projeto 
-- Nos primeiros dias da enchente, as cidades do Vale do Sinos organizaram uma planilha chamada “Centros Voluntários Novo Hamburgo e Região”, atualizada diariamente com informações sobre abrigos, vagas disponíveis, endereços, necessidades de voluntários e doações. Essa planilha chegou a alguns grupos de analytics e inteligência artificial, onde três das nossas voluntárias a encontraram. Elas, que não são do RS, se solidarizaram e criaram um dashboard com essas informações, batizado de Painel Solidário. Após apresentar o trabalho a uma colega do RS, foi feita a conexão com a Universidade Feevale e a comunidade local.
+Nos primeiros dias da enchente, as cidades do Vale do Sinos organizaram uma planilha chamada “Centros Voluntários Novo Hamburgo e Região”, atualizada diariamente com informações sobre abrigos, vagas disponíveis, endereços, necessidades de voluntários e doações. Essa planilha chegou a alguns grupos de analytics e inteligência artificial, onde três das nossas voluntárias a encontraram. Elas, que não são do RS, se solidarizaram e criaram um dashboard com essas informações, batizado de Painel Solidário. Após apresentar o trabalho a uma colega do RS, foi feita a conexão com a Universidade Feevale e a comunidade local.
 
 ## 🚀 Evolução do Projeto 
-- A partir deste momento, o projeto cresceu consideravelmente, evoluindo para uma plataforma de gestão humanitária para momentos de crise, não apenas consumindo informação, mas também estruturando uma plataforma de apoio eficaz.
+A partir deste momento, o projeto cresceu consideravelmente, evoluindo para uma plataforma de gestão humanitária para momentos de crise, não apenas consumindo informação, mas também estruturando uma plataforma de apoio eficaz.
 
 ## 🔄 Nova Fase do Projeto 
-- Estamos mapeando todos os estepes da crise para atuar rapidamente em futuras crises humanitárias. Nosso time se divide em:
-    - **Time da Plataforma**: Desenvolvedores, profissionais de TI, design e experiência, responsáveis pela criação e manutenção da plataforma.
-    - **Time da Informação**: Voluntários responsáveis pela alimentação do dashboard com informações da plataforma e pela divulgação e treinamento das pessoas que atuam nos abrigos.
+Estamos mapeando todos os estepes da crise para atuar rapidamente em futuras crises humanitárias. Nosso time se divide em:
+ - **Time da Plataforma**: Desenvolvedores, profissionais de TI, design e experiência, responsáveis pela criação e manutenção da plataforma.
+ - **Time da Informação**: Voluntários responsáveis pela alimentação do dashboard com informações da plataforma e pela divulgação e treinamento das pessoas que atuam nos abrigos.
 
 ## ⚙️ Funcionamento da Plataforma 
-- Nossa plataforma possui módulos distintos e complementares para registrar informações sobre a crise:
-    - **Doação**: Necessidades de doações em cada abrigo, incluindo quantidade, prioridade, tamanho, gênero e medidas.
-    - **Abrigos**: Endereço, responsáveis, ocupação, status e categoria.
-    - **Voluntariado**: Necessidade de voluntários, categorias, atividades, turnos e horários.
-    - **Segurança, Poder Público, Logística, Distribuição e Resgate**: Em mapeamento.
+Nossa plataforma possui módulos distintos e complementares para registrar informações sobre a crise:
+ - **Doação**: Necessidades de doações em cada abrigo, incluindo quantidade, prioridade, tamanho, gênero e medidas.
+ - **Abrigos**: Endereço, responsáveis, ocupação, status e categoria.
+ - **Voluntariado**: Necessidade de voluntários, categorias, atividades, turnos e horários.
+ - **Segurança, Poder Público, Logística, Distribuição e Resgate**: Em mapeamento.
 
 ## 🤝 Propósitos e Colaborações 
-- Existem soluções parecidas, mas não somos concorrentes; temos propósitos diferentes e estamos sempre dispostos a compartilhar dados e informações pelo bem da comunidade e reconstrução do nosso estado. Não direcionaremos nossa solução a um servidor ou banco de dados privado; isso é inegociável.
+Existem soluções parecidas, mas não somos concorrentes; temos propósitos diferentes e estamos sempre dispostos a compartilhar dados e informações pelo bem da comunidade e reconstrução do nosso estado. Não direcionaremos nossa solução a um servidor ou banco de dados privado; isso é inegociável.
 
 ## 🎯 Quem Pode Usar?
-- O projeto open source é destinado a qualquer pessoa ou organização envolvida em crises humanitárias, doação, voluntariado, iniciativas sociais ou abrigos. Prefeituras, órgãos públicos, ONGs, iniciativas privadas e grupos voluntários podem se beneficiar. Estamos abertos as colaborações para promover o bem comum.
+O projeto open source é destinado a qualquer pessoa ou organização envolvida em crises humanitárias, doação, voluntariado, iniciativas sociais ou abrigos. Prefeituras, órgãos públicos, ONGs, iniciativas privadas e grupos voluntários podem se beneficiar. Estamos abertos as colaborações para promover o bem comum.
