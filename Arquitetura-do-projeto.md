@@ -24,6 +24,13 @@ O frontend foi construído com ReactJS e TypeScript, uma poderosa combinação q
 
 O backend foi construído com NestJS e TypeScript, proporcionando um ambiente de desenvolvimento altamente tipado e orientado a objetos para facilitar o desenvolvimento e a manutenção de aplicativos server-side complexos. Utilizamos o TypeORM como ORM (Object-Relational Mapping) para simplificar a interação com o banco de dados PostgreSQL, um sistema de gerenciamento de banco de dados relacional de código aberto e altamente escalável.
 
+### ✨ Infraestrutura
+- **Banco de Dados**: PostgreSQL
+- **Containers**: Docker e Docker Compose
+- **Sistema Operacional recomendado**: Linux
+
+A aplicação utiliza containers para facilitar a sua distribuição e implantação, e pode ser hospedada em ambientes Linux e Windows, sendo recomendado, o uso em Linux. A mesma, utiliza [docker-compose](https://docs.docker.com/compose/) para a inicialização do stack completo, com os serviços e recursos de infraestrutura necessários.
+
 ### 🧩 Módulos da Plataforma
 A plataforma é modular, permitindo a adição e remoção de funcionalidades conforme necessário. Os principais módulos incluem:
 
