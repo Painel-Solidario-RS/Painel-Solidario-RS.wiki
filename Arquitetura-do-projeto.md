@@ -52,9 +52,6 @@ A documentação detalhada e o suporte são cruciais para a sustentabilidade do 
 
 **Suporte**
 
-Canais de Comunicação
-- Discord: [Link](https://discord.gg/8aanwVVe)
-- Email: support@example.com
 - [FAQs](https://github.com/orgs/Painel-Solidario-RS/discussions): Perguntas frequentes sobre o projeto, incluindo soluções para problemas comuns.
 - Tutoriais: Vídeos e artigos tutoriais para ajudar você a começar a trabalhar com a plataforma e contribuir de maneira eficaz.
 
