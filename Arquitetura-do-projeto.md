@@ -41,8 +41,21 @@ A plataforma é modular, permitindo a adição e remoção de funcionalidades co
 - **🚚 Módulo de Logística e Distribuição**: (Em desenvolvimento) Gerenciamento de centros de distribuição e logística de suprimentos.
 
 ### 📚 Documentação e Suporte
+A documentação detalhada e o suporte são cruciais para a sustentabilidade do projeto. Abaixo estão os recursos disponíveis para ajudar você a contribuir e resolver qualquer dúvida que possa ter.
 
-A documentação detalhada e o suporte são cruciais para a sustentabilidade do projeto.
+**Documentação**
 
-- **Documentação**: Guia de instalação, manual do usuário, documentação de APIs, guias de contribuição.
-- **Suporte**: Canais de comunicação para suporte (Slack, Discord, email), FAQs, tutoriais.
+- [Guia de Instalação](Instalação): Instruções detalhadas sobre como configurar e executar o projeto em seu ambiente local.
+- [Guia de Uso](Guia-de-Uso): Instruções sobre como utilizar a plataforma, incluindo tutoriais passo a passo.
+- Documentação de APIs: Informações detalhadas sobre as APIs utilizadas no projeto, incluindo endpoints, parâmetros e exemplos de uso.
+- [Guias de Contribuição](Como-contribuir): Orientações sobre como contribuir para o projeto, incluindo padrões de código, práticas recomendadas e processos de revisão.
+
+**Suporte**
+
+Canais de Comunicação
+- Discord: [Link](https://discord.gg/8aanwVVe)
+- Email: support@example.com
+- [FAQs](https://github.com/orgs/Painel-Solidario-RS/discussions): Perguntas frequentes sobre o projeto, incluindo soluções para problemas comuns.
+- Tutoriais: Vídeos e artigos tutoriais para ajudar você a começar a trabalhar com a plataforma e contribuir de maneira eficaz.
+
+Se precisar de ajuda, sinta-se à vontade para usar qualquer um dos canais de suporte mencionados acima. Estamos aqui para ajudar e garantir que sua experiência com o Painel Solidário seja a melhor possível.
