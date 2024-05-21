@@ -45,20 +45,20 @@ Antes de começar, certifique-se de que você tem:
 
 4. **Faça as Modificações Necessárias**
 
-   Faça as modificações necessárias no código. Certifique-se de seguir as diretrizes de codificação do projeto e de que seu código está bem documentado.
+   Faça as modificações necessárias no código. Certifique-se de seguir as [diretrizes de codificação](../Padrões-e-boas-práticas-de-desenvolvimento) do projeto e de que seu código está bem documentado.
 
 5. **Faça o Commit de Suas Alterações**
 
-   Após fazer as alterações, faça o commit de suas mudanças:
+   Após fazer as alterações, faça o commit de suas mudanças, seguindo as diretrizes conforme tópico [Commits](../Fluxo-de-Publicação):
    ```bash
    git add .
-   git commit -m "Descrição das minhas alterações"
+   git commit -m "Description of my changes"
    ```
 6. **Envie suas Alterações para o GitHub**
 
    Envie suas alterações para o repositório forked no GitHub:
    ```bash
-   git push main minha-contribuicao
+   git push main my-new-feature
    ```
 7. **Abra um Pull Request**
 
