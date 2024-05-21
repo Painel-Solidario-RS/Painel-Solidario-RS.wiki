@@ -18,20 +18,31 @@ Antes de começar, certifique-se de que você tem:
 
 1. **Faça um Fork do Repositório**
    
-   Vá até o repositório principal do projeto no GitHub e clique no botão **Fork** no canto superior direito. Isso criará uma cópia do repositório em sua própria conta do GitHub.
+   Vá até o repositório principal do projeto no GitHub e clique no botão **Fork** no canto superior direito ou clique [aqui](https://github.com/Painel-Solidario-RS/Painel-Solidario-RS/fork). Isso criará uma cópia do repositório em sua própria conta do GitHub.
 
 2. **Clone o Repositório Forked**
    
    Clone o repositório forked para sua máquina local:
    ```bash
    git clone https://github.com/<seu-usuario>/Painel-Solidario-RS.git
-3. **Crie uma Branch para sua Contribuição**
+3. **Crie uma Branch a partir de uma Issue**
 
-   Navegue até o diretório do projeto clonado e crie uma nova branch para sua contribuição:
+   3.1 Navegue até [Issues](https://github.com/Painel-Solidario-RS/Painel-Solidario-RS/issues) no repositório do projeto 
+   
+   3.2 Dentro da issue, em Assignees, vincule seu Profile
+
+   3.3 Ainda na issue, atualize o status do Projects para 'In Progress'
+
+   3.4 Certifique que você está na branch `main` do seu fork. Você pode usar o comando `git status` para confirmar em qual branch você está atualmente.
+
+   3.5 Crie uma nova branch a partir de uma issue aberta no repositório ou vincule a usa branch criada, sua branch deve ser baseada na _Main_, assim para criar a branch via terminal, faça:
    ```bash
    cd Painel-Solidario-RS
-   git checkout -b minha-contribuicao
+
+   git checkout -b my-new-feature
    ```
+   Substitua `my-new-feature` seguindo a convenção para criação de branch conforme tópico [Branches](../Fluxo-de-Publicação) no Fluxo de Publicação.
+
 4. **Faça as Modificações Necessárias**
 
    Faça as modificações necessárias no código. Certifique-se de seguir as diretrizes de codificação do projeto e de que seu código está bem documentado.
@@ -47,7 +58,7 @@ Antes de começar, certifique-se de que você tem:
 
    Envie suas alterações para o repositório forked no GitHub:
    ```bash
-   git push origin minha-contribuicao
+   git push main minha-contribuicao
    ```
 7. **Abra um Pull Request**
 
