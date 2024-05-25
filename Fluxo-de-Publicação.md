@@ -11,7 +11,7 @@ Para organizar e padronizar o desenvolvimento do projeto, as branches devem ser 
 
 A estrutura das branches deve seguir este formato:
 ```bash
-[<Branch Type>]/brief-description-of-the-change
+<Branch Type>/brief-description-of-the-change
 
 ```
 
@@ -44,7 +44,7 @@ A estrutura das branches deve seguir este formato:
 
 Utilizaremos commits com o tipo, o número do ticket seguido por sua descrição em inglês. A estrutura deve seguir este formato:
 ```bash
-[<Commit Type>] #[<Ticket Number>] brief-description-of-the-change
+<Commit Type>: brief-description-of-the-change (#<Ticket Number>)
 
 ```
 #### Tipo de Commit:
@@ -62,5 +62,5 @@ Indica o tipo de alteração que está sendo feita. Pode ser os seguintes tipos:
 Exemplo:
 
 ```
-[feat] #123 Add funcionalities of login
+feat: Add funcionalities of login (#123)
 ```
