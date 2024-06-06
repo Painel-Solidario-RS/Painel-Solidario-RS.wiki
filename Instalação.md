@@ -45,7 +45,7 @@ http://localhost:3000
 ## 🔙 Configurando o Backend
 Pelo terminal, navegue até o diretório do Backend
 ```bash
-cd seu-projeto/apps/backend
+cd seu-projeto/apps/api
 ```
 Instale as dependências
 ```bash
